@@ -37,7 +37,7 @@ Gas - with no Proof of Work and by leveraging Proof of Block Inclusion, gas on O
 
 ## How is Obscuro different from other L2s?
 
-We're different in a few ways. Obscuro is a general-purpose L2 on Ethereum. Think Optimistic-based L2s; these allow you to redeploy/deploy existing/new Ethereum Dapps, save massively on gas and transact a lot faster, except they come with long withdrawal times and are generally centralised. ZK-Rollups, the other type of L2, offers the same advantages plus confidentiality; however, they are not general-purpose unless they're centralised.
+We're different in a few ways. Obscuro is a general-purpose L2 on Ethereum. Think Optimistic-based L2s; these allow you to redeploy/deploy existing/new Ethereum Dapps, save massively on gas and transact a lot faster, except they come with long withdrawal times and are generally centralised. ZK-Rollups, the other type of L2 offers similar advantages; they have no withdrawal delay, however, they are not general-purpose. Currently, all rollup solutions are centralised.
 
 We designed Obscuro to sit in the sweet spot between Optimistic and ZK rollups. In addition, with Obscuro, out of the box, you'll be part of a completely decentralised network, get complete data confidentially (private balances, transacting, etc.), and MEV prevention baked in.
 
