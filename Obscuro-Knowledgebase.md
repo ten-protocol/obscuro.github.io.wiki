@@ -6,7 +6,10 @@ Heading 1 (H1): a knowledgebase section, e.g. Obscuro Concepts
 Heading 2 (H2): a new entry under a knowledgebase section, e.g. Optimistic Rollups
 Heading 2 (H2): a heading to assist with the flow of text under you H2 entry
 
-For example:
-# Obscuro Concepts
-## Optimistic Rollups
-### How optimistic rollups work
+In markdown this looks like:
+
+`# Obscuro Concepts`
+
+`## Optimistic Rollups`
+
+`### How optimistic rollups work`
