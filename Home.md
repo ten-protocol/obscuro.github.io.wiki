@@ -1,4 +1,4 @@
-![Obscuro](https://github.com/obscuronet/obscuro.github.io/blob/main/assets/images/obscuro-full.png)
+![Obscuro](https://github.com/obscuronet/obscuro.github.io/blob/main/assets/images/Obscuro-white-strip.png)
 
 1. [What is Obscuro?](https://github.com/obscuronet/obscuro.github.io/wiki/what-is-obscuro)
 2. [What Problem Does Obscuro Solve?](https://github.com/obscuronet/obscuro.github.io/wiki/what-problem-does-obscuro-solve)
