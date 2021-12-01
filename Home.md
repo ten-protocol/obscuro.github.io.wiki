@@ -1,1 +1,16 @@
-Welcome to the obscuro.github.io wiki!
+![Obscuro](https://github.com/obscuronet/obscuro.github.io/blob/main/assets/images/obscuro-full.png)
+
+1. [What is Obscuro](https://github.com/obscuronet/obscuro.github.io/wiki/what-is-obscuro)
+2. [What Problem Does Obscuro Solve?](https://github.com/obscuronet/obscuro.github.io/wiki/what-problem-does-obscuro-solve)
+3. [How is Obscuro Different From Other L2s](https://github.com/obscuronet/obscuro.github.io/wiki/how-is-obscuro-different-from-other-l2s)
+
+## What is Obscuro?
+Obscuro is a general-purpose, privacy-first Ethereum L2 solution that sits between Optimistic and ZK rollups. It leverages Trusted Execution Environments to benefit from the best of both worlds.
+
+## What Problem Does Obscuro Solve?
+Obscuro solves 4 problems. More details [here](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase#what-problem-does-obscuro-solve)
+
+## How is Obscuro Different From Other L2s?
+Obscuro is different in a number of ways. More details [here](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase#how-is-obscuro-different-from-other-l2s)
+
+For more answers to your questions go to the [Obscuro Knowledgebase](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase)
