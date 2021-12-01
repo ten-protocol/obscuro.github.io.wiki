@@ -8,9 +8,9 @@
 Obscuro is a general-purpose, privacy-first Ethereum L2 solution that sits between Optimistic and ZK rollups. It leverages Trusted Execution Environments to benefit from the best of both worlds.
 
 ## What Problem Does Obscuro Solve?
-Obscuro solves 4 problems. More details [here](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase#what-problem-does-obscuro-solve)
+Obscuro solves [4 problems](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase#what-problem-does-obscuro-solve)
 
 ## How is Obscuro Different From Other L2s?
-Obscuro is different in a number of ways. More details [here](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase#how-is-obscuro-different-from-other-l2s)
+Obscuro is different in [a number of ways](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase#how-is-obscuro-different-from-other-l2s)
 
 For more answers to your questions go to the [Obscuro Knowledgebase](https://github.com/obscuronet/obscuro.github.io/wiki/Obscuro-Knowledgebase)
