@@ -1,6 +1,6 @@
 ![Obscuro](https://github.com/obscuronet/obscuro.github.io/blob/main/assets/images/obscuro-full.png)
 
-1. [What is Obscuro](https://github.com/obscuronet/obscuro.github.io/wiki/what-is-obscuro)
+1. [What is Obscuro?](https://github.com/obscuronet/obscuro.github.io/wiki/what-is-obscuro)
 2. [What Problem Does Obscuro Solve?](https://github.com/obscuronet/obscuro.github.io/wiki/what-problem-does-obscuro-solve)
 3. [How is Obscuro Different From Other L2s](https://github.com/obscuronet/obscuro.github.io/wiki/how-is-obscuro-different-from-other-l2s)
 
