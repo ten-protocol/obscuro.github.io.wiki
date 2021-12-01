@@ -99,8 +99,8 @@ Transactions on Obsuro are paid for using OBX, the native utility token of the n
 
 ## How can I contribute to the Obscuro project?
 
-* Join the team. We're currently hiring!
+* [Join the team](https://whitepaper.obscu.ro/about/join-the-team.html). We're currently hiring!
 
-* Contribute to our open-source efforts
+* Contribute to our [open-source efforts](https://github.com/obscuronet)
 
-* Join the discussion on Telegram
+* Join the discussion on [Telegram](https://t.me/obscuronet)
