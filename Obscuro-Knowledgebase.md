@@ -2,7 +2,7 @@
 
 We have put together some guidelines and FAQs that will help you understand Obscuro better. Use the GitHub search at the top of the browser window to search wiki body text.
 
-# Guidance on formatting text for the knowledgebase
+## Guidance on formatting text for the knowledgebase
 
 To format these pages correctly use the headings as follows:
 Heading 1 (H1): a knowledgebase section, e.g. Obscuro Concepts
